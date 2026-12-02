@@ -67,8 +67,9 @@ supportedLocales = {
     "th",
     "tl",
     "tr",
-    "zh-Hans",
     "uk",
+    "vi",
+    "zh-Hans",
 }
 
 # The default order for the categories of stats on the SVG

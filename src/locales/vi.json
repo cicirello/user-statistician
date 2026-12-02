@@ -1,0 +1,47 @@
+{
+  "titleTemplate": "Hoạt động GitHub của {0}",
+  "categoryLabels": {
+    "general": {
+      "heading": "Thống kê và thông tin chung",
+      "column-one": null,
+      "column-two": null
+    },
+    "repositories": {
+      "heading": "Kho lưu trữ",
+      "column-one": "Không phải bản fork",
+      "column-two": "Tất cả"
+    },
+    "contributions": {
+      "heading": "Đóng góp",
+      "column-one": "Trong năm qua",
+      "column-two": "Tổng cộng"
+    },
+    "languages": {
+      "heading": "Phân bố ngôn ngữ trong các kho lưu trữ công khai",
+      "column-one": null,
+      "column-two": null
+    }
+  },
+  "statLabels": {
+    "joined": "Năm tham gia GitHub",
+    "featured": "Kho lưu trữ nổi bật",
+    "mostStarred": "Kho lưu trữ có nhiều sao nhất",
+    "mostForked": "Kho lưu trữ có nhiều fork nhất",
+    "followers": "Người theo dõi",
+    "following": "Đang theo dõi",
+    "sponsors": "Nhà tài trợ",
+    "sponsoring": "Đang tài trợ",
+    "public": "Kho lưu trữ của tôi",
+    "starredBy": "Lượt gắn sao",
+    "forkedBy": "Lượt fork",
+    "watchedBy": "Số người theo dõi kho lưu trữ",
+    "templates": "Kho lưu trữ mẫu",
+    "archived": "Đã lưu trữ",
+    "commits": "Lượt commit",
+    "issues": "Vấn đề",
+    "prs": "Pull request",
+    "reviews": "Lượt đánh giá pull request",
+    "contribTo": "Đã đóng góp cho",
+    "private": "Đóng góp riêng tư"
+  }
+}
