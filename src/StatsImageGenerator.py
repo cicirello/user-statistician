@@ -545,13 +545,10 @@ class StatsImageGenerator:
         Keyword arguments:
         count - The count to format.
         """
-        if (not self.isInt(count)) or count < 100000:
+        if not self.isInt(count):
             return count
-        elif count < 1000000:
-            return "{0:.1f}K".format(count // 100 * 100 / 1000)
-        else:
-            # can such a real user exist?
-            return "{0:.1f}M".format(count // 100000 * 100000 / 1000000)
+        return "{0:,}".format(int(count))
+
         
     def finalizeImageData(self):
         """Inserts the height into the svg opening tag and the rect for the background.
